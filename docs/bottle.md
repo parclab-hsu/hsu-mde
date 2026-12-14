@@ -1,5 +1,11 @@
 # PET 물병 쥐기
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD 손이 PET 물병 500 mL를 쥐고 100 mm 들어 올리는 장면입니다(정해 둔 동작, 손가락 닫는 구간 4배속, 64번 중 59번 들기). 자세한 내용은 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다.
+
+    <video class="mde-video" src="../media/cloid/bottle-pet500.mp4" poster="../media/cloid/bottle-pet500.jpg" controls muted loop playsinline preload="none"></video>
+
+
 [플라스틱 컵 쥐기](plastic-cup.md)와 같은 동작으로 **500 ml PET 생수병**(몸통 지름 65 mm, 높이 205 mm, 벽 두께 0.16 mm)을
 쥡니다. 옆에서 감싸 쥐고, 80 mm 들어 올려 더 세게 쥐었다가 풀고, 내려놓습니다. **빈 병, 물 1/3, 물 2/3, 가득(마개 닫음),
 가득(마개 엶)** 다섯 경우를 비교합니다. 병 벽의 색은 변형 방향(적색: 바깥으로, 청색: 안쪽으로)입니다. 기준: 2026-10-25,
