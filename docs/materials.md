@@ -1,5 +1,11 @@
 # 소재별 손가락 가압
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD 검지 손끝으로 같은 다섯 소재를 누른 결과는 [CLOiD 로봇 팔과 손](cloid.md#_3)에 있습니다(영상은 점토). 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다.
+
+    <video class="mde-video" src="../media/cloid/press-clay.mp4" poster="../media/cloid/press-clay.jpg" controls muted loop playsinline preload="none"></video>
+
+
 Allegro Hand가 160 × 160 mm 패드를 검지·중지·약지로 세 번 눌렀다 떼는 장면입니다. 손과 동작은 그대로 두고
 **패드 소재 Profile만 바꿔** 다섯 번 실행했습니다. 패드 색이 짙을수록 깊게 눌린 곳입니다. 기준: 2026-10-22, Isaac Sim 5.0.0, 120 Hz.
 

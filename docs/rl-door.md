@@ -1,5 +1,11 @@
 # 강화학습 데모 — 가전 문 열기
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD가 오른손으로 냉장고 문을 여는 장면(정해 둔 동작, 64번 중 64번 열기·MDE 기준 47번)입니다. 세탁기·식기세척기 문과 학습 결과는 CLOiD 페이지에 있습니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
+
+    <video class="mde-video" src="../media/cloid/door-fridge.mp4" poster="../media/cloid/door-fridge.jpg" controls muted loop playsinline preload="none"></video>
+
+
 Allegro Hand가 가전제품 네 종(냉장고·오븐형 전자레인지·식기세척기·드럼세탁기)의 **손잡이를 쥐고 문을 여는 동작**을
 강화학습(PPO)으로 배운 결과입니다. 가전마다 같은 장면 512개를 GPU 한 장(RTX 5080 16 GB)에서 동시에 돌려 800회(iteration)
 학습했습니다. 기준: 2026-10-30, Isaac Sim 5.0.0 · Isaac Lab 2.2.1. 모든 결과는 시뮬레이션입니다.

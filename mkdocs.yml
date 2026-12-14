@@ -48,6 +48,7 @@ extra:
 
 nav:
   - 개요: index.md
+  - CLOiD 로봇 팔과 손 (12-14): cloid.md
   - MDE 소개 · 기능: features.md
   - SimReady asset 과 MDE: simready.md
   - 대표 데모: demo.md

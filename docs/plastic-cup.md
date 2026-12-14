@@ -1,5 +1,11 @@
 # 플라스틱 컵 쥐기
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD 손이 PET 컵(9·16·20·24 oz)을 쥐고 드는 장면입니다. 영상은 16 oz(손가락 닫는 구간 4배속). 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
+
+    <video class="mde-video" src="../media/cloid/cup-pet16.mp4" poster="../media/cloid/cup-pet16.jpg" controls muted loop playsinline preload="none"></video>
+
+
 [종이컵 쥐기](cup.md)와 같은 동작으로 투명 **PET 16 oz 냉음료 컵**(윗지름 98 mm, 아랫지름 58 mm, 높이 115 mm, 벽 두께 0.25 mm)을
 쥡니다. 옆에서 감싸 쥐고, 80 mm 들어 올려 더 세게 쥐었다가 풀고, 내려놓습니다. **빈 컵, 물 1/3, 물 2/3** 세 경우와 **컵 크기 네 가지**(9 / 16 / 20 / 24 oz)를 비교합니다.
 500 ml 물병은 [PET 물병 쥐기](bottle.md)에 있습니다.

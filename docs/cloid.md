@@ -1,0 +1,89 @@
+# CLOiD 로봇 팔과 손
+
+<span class="mde-badge">2026-12-14 갱신</span>
+
+지금까지 이 사이트의 실험은 팔 없이 떠 있는 Allegro Hand로 했습니다. 2026-12-14부터 모든 실험·학습·영상은
+**휴머노이드 로봇 LG CLOiD의 팔과 손(W-1A)** 으로 다시 합니다. 손은 팔 끝(손목)에 붙어 있고, 손목 위치는 팔 관절을
+움직여 맞춥니다. 로봇 손은 앞으로 여러 제조사의 손으로 바꿔 끼워 같은 시험을 할 계획입니다.
+
+이 페이지는 학습 없이 **정해 둔 동작**으로 먼저 확인한 결과입니다. 같은 과제를 1,024개 환경에서 강화학습(PPO)으로
+다시 학습하고 있으며, 끝나는 대로 학습된 동작의 영상과 결과로 바꿉니다. 모든 결과는 시뮬레이션입니다
+(Isaac Sim 5.0.0 · Isaac Lab 2.2.1).
+
+## 컵 다섯 가지 쥐고 들기
+
+탁자 위 컵을 CLOiD 오른손이 옆에서 감싸 쥐고 100 mm 들어 올립니다. 컵의 모양·무게·벽 성질은 소재 Profile에서 읽고,
+동작은 컵마다 같습니다. 손가락은 실제 손의 속도로 천천히 닫힙니다. 영상은 손가락이 닫히는 구간을 **4배속**,
+들어 올리는 구간을 실제 속도로 보여 줍니다.
+
+<div class="mde-grid">
+<figure><video src="../media/cloid/cup-paper16.mp4" poster="../media/cloid/cup-paper16.jpg" controls muted loop playsinline preload="none"></video><figcaption>종이컵 16 oz</figcaption></figure>
+<figure><video src="../media/cloid/cup-pet9.mp4" poster="../media/cloid/cup-pet9.jpg" controls muted loop playsinline preload="none"></video><figcaption>PET 컵 9 oz</figcaption></figure>
+<figure><video src="../media/cloid/cup-pet16.mp4" poster="../media/cloid/cup-pet16.jpg" controls muted loop playsinline preload="none"></video><figcaption>PET 컵 16 oz</figcaption></figure>
+<figure><video src="../media/cloid/cup-pet20.mp4" poster="../media/cloid/cup-pet20.jpg" controls muted loop playsinline preload="none"></video><figcaption>PET 컵 20 oz</figcaption></figure>
+<figure><video src="../media/cloid/cup-pet24.mp4" poster="../media/cloid/cup-pet24.jpg" controls muted loop playsinline preload="none"></video><figcaption>PET 컵 24 oz</figcaption></figure>
+</div>
+
+컵마다 64번 실행한 결과입니다.
+
+| 컵 | 들기 성공 | MDE 기준 성공 |
+|---|---:|---:|
+| 종이컵 16 oz | 64 / 64 | 36 / 64 |
+| PET 컵 9 oz | 57 / 64 | 0 / 64 |
+| PET 컵 16 oz | 56 / 64 | 11 / 64 |
+| PET 컵 20 oz | 64 / 64 | 30 / 64 |
+| PET 컵 24 oz | 64 / 64 | 38 / 64 |
+
+- **들기 성공**: 컵을 떨어뜨리지 않고 끝까지 들고 있음. **MDE 기준 성공**: 들기 성공에 더해, 쥐는 동안 컵 벽이 소재 한계를 넘어 눌리지 않음.
+- 다섯 컵 모두 CLOiD 손에 들어가고 들어 올려집니다. 정해 둔 동작은 컵에 맞춰 쥐는 힘을 바꾸지 않으므로, 벽이 무른 컵(PET 9 oz)은 쥐는 동안 벽이 한계를 넘습니다. 컵마다 쥐는 힘을 배우도록 학습하는 이유입니다.
+- 한 컵(실험용 종이컵)에서 학습한 동작을 다른 컵에 그대로 쓰면 들기 성공부터 크게 떨어졌습니다(PET 컵 16 oz 128번 중 10번). 그래서 컵마다 따로 학습합니다.
+
+## 가전 문 열기
+
+CLOiD가 오른손으로 손잡이를 잡고 문을 엽니다. 냉장고는 사람에 가까운 팔 자세로, 식기세척기는 손가락으로 걸쇠를 푼 뒤
+문을 손바닥에 얹어 내립니다. 영상은 실제 속도입니다.
+
+<div class="mde-grid">
+<figure><video src="../media/cloid/door-fridge.mp4" poster="../media/cloid/door-fridge.jpg" controls muted loop playsinline preload="none"></video><figcaption>냉장고 문 (90°)</figcaption></figure>
+<figure><video src="../media/cloid/door-washer.mp4" poster="../media/cloid/door-washer.jpg" controls muted loop playsinline preload="none"></video><figcaption>드럼세탁기 문 (90°)</figcaption></figure>
+<figure><video src="../media/cloid/door-dishwasher.mp4" poster="../media/cloid/door-dishwasher.jpg" controls muted loop playsinline preload="none"></video><figcaption>식기세척기 문 (80°)</figcaption></figure>
+</div>
+
+문마다 64번 실행한 결과입니다.
+
+| 문 | 목표 각도까지 열기 | MDE 기준 성공 |
+|---|---:|---:|
+| 냉장고 | 64 / 64 | 47 / 64 |
+| 드럼세탁기 | 64 / 64 | 16 / 64 |
+| 식기세척기 | 64 / 64 | 63 / 64 |
+
+- **MDE 기준 성공**: 문을 연 것에 더해, 손끝 패드가 소재 한계를 넘지 않고 손을 뗀 뒤 자국이 남지 않음.
+- 세탁기 문은 손잡이를 당길 때 손끝에 힘이 몰려 MDE 기준 성공이 적습니다. 학습으로 힘을 손바닥 쪽으로 나누는지 확인하고 있습니다.
+
+## 소재별 손끝 가압
+
+CLOiD 오른손 검지 손끝(반경 7 mm)으로 소재 시편을 0.25 · 0.5 · 1.0 N 세 단계로 눌렀다 뗍니다. 동작은 그대로 두고 소재 Profile만 바꿨습니다.
+영상 오른쪽 그래프는 팔 관절 토크와 손가락별 접촉력입니다.
+
+<div class="mde-grid">
+<figure><video src="../media/cloid/press-silicone.mp4" poster="../media/cloid/press-silicone.jpg" controls muted loop playsinline preload="none"></video><figcaption>실리콘 고무(연질)</figcaption></figure>
+<figure><video src="../media/cloid/press-elastomer.mp4" poster="../media/cloid/press-elastomer.jpg" controls muted loop playsinline preload="none"></video><figcaption>엘라스토머 패드</figcaption></figure>
+<figure><video src="../media/cloid/press-soft-foam.mp4" poster="../media/cloid/press-soft-foam.jpg" controls muted loop playsinline preload="none"></video><figcaption>연질 폼</figcaption></figure>
+<figure><video src="../media/cloid/press-dense-foam.mp4" poster="../media/cloid/press-dense-foam.jpg" controls muted loop playsinline preload="none"></video><figcaption>고밀도 폼</figcaption></figure>
+<figure><video src="../media/cloid/press-clay.mp4" poster="../media/cloid/press-clay.jpg" controls muted loop playsinline preload="none"></video><figcaption>점토</figcaption></figure>
+</div>
+
+| 소재 | 1.0 N에서 최대 눌림 깊이 | 뗀 뒤 남은 자국 |
+|---|---:|---:|
+| 실리콘 고무(연질) | 1.34 mm | 0.00 mm |
+| 엘라스토머 패드 | 0.31 mm | 0.00 mm |
+| 연질 폼 | 1.12 mm | 0.16 mm |
+| 고밀도 폼 | 0.55 mm | 0.07 mm |
+| 점토 | 1.27 mm | 1.18 mm |
+
+- 탄성체(실리콘·엘라스토머)는 완전히 돌아오고, 폼은 일부, 점토는 거의 전부 자국으로 남습니다. Allegro Hand 세 손가락 가압(이전, [소재별 손가락 가압](materials.md))과 같은 순서입니다.
+
+## 다음
+
+- 컵 다섯 가지·문 세 가지·펜 쥐기를 CLOiD로 학습(1,024개 환경). 끝나면 학습된 동작의 영상과 결과로 바꿉니다.
+- 구슬·달걀·젤리 집기, 수건, 노브, 오븐 문, 펜 돌리기는 CLOiD 과제를 새로 만든 뒤 학습합니다. 그때까지 해당 페이지의 Allegro Hand 결과는 이전 결과로 남겨 둡니다.

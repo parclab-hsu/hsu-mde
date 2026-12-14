@@ -5,16 +5,20 @@ hide:
 
 # Manufacturing Deformation Engine (MDE)
 
-<span class="mde-badge">연구개발 진행 중</span> · **한성대학교 PARC Lab** · 기준일 2026-11-28
+<span class="mde-badge">연구개발 진행 중</span> · **한성대학교 PARC Lab** · 기준일 2026-12-14
 
 MDE는 로봇이 물체를 **누르고 쥐고 집을 때, 물체가 얼마나 눌리고 손을 뗀 뒤 무엇이 남는지**를 계산하는 시뮬레이션 엔진입니다.
 NVIDIA Isaac Sim·Isaac Lab 안에서 로봇 손의 동작과 함께 매 스텝 돌며, 눌린 깊이·남은 자국·주름·늘어남과
 금·찢김·항복 같은 소재 한계 초과를 냅니다. 소재는 Material Profile 파일로 바꾸므로, 같은 동작에서 소재만 바꿔 결과를 비교할 수 있습니다.
 이 사이트는 지금까지의 **시뮬레이션 실험 결과**(영상·이미지·접촉력·관절 토크·강화학습 평가)를 공개합니다.
 
+<video class="mde-video" src="media/cloid/cup-paper16.mp4" poster="media/cloid/cup-paper16.jpg" controls muted loop playsinline></video>
+
+<p style="text-align:center"><small><b>CLOiD (2026-12-14)</b> — 휴머노이드 로봇 LG CLOiD의 팔과 손이 종이컵을 쥐고 100 mm 들어 올립니다(정해 둔 동작, 손가락 닫는 구간 4배속). 다섯 가지 컵·가전 문 세 가지는 <a href="cloid/">CLOiD 로봇 팔과 손</a>에 있습니다.</small></p>
+
 <video class="mde-video" src="media/cup-quick.mp4" poster="media/cup-quick.jpg" controls muted loop playsinline></video>
 
-<p style="text-align:center"><small><b>대표 데모</b> — Allegro Hand가 종이컵을 빠르게 쥐고 들었다가 놓쳐 떨어뜨리는 4.8 s 장면(실제 시간 재생). 스텝마다 계산 시간을 함께 기록했습니다 → <a href="demo/">대표 데모</a></small></p>
+<p style="text-align:center"><small><b>이전 대표 데모</b> — Allegro Hand가 종이컵을 빠르게 쥐고 들었다가 놓쳐 떨어뜨리는 4.8 s 장면(실제 시간 재생). 스텝마다 계산 시간을 함께 기록했습니다 → <a href="demo/">대표 데모</a></small></p>
 
 ## MDE가 필요한 이유
 

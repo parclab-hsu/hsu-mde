@@ -1,5 +1,11 @@
 # 종이컵 쥐기
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD 손이 종이컵 16 oz를 쥐고 100 mm 들어 올리는 장면(정해 둔 동작, 손가락 닫는 구간 4배속)입니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
+
+    <video class="mde-video" src="../media/cloid/cup-paper16.mp4" poster="../media/cloid/cup-paper16.jpg" controls muted loop playsinline preload="none"></video>
+
+
 Allegro Hand가 탁자 위 16 oz 종이컵(윗지름 90 mm, 아랫지름 60 mm, 높이 136 mm)을 옆에서 감싸 쥐고, 80 mm 들어 올린 뒤
 더 세게 쥐었다가 풀고, 내려놓는 동작입니다. 각 손가락 관절은 정해진 토크까지만 힘을 내는 **토크 제한 쥐기**로 닫습니다.
 컵 벽의 색은 변형 방향(적색: 바깥으로, 청색: 안쪽으로)입니다. 기준: 2026-10-25, Isaac Sim 5.0.0.
