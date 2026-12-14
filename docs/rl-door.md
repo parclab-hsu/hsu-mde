@@ -1,7 +1,7 @@
 # 강화학습 데모 — 가전 문 열기
 
 !!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
-    CLOiD가 오른손으로 냉장고 문을 여는 장면(정해 둔 동작, 384번 중 384번 열기·MDE 기준 243번)입니다. 세탁기·식기세척기 문과 학습 결과는 CLOiD 페이지에 있습니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
+    CLOiD가 오른손으로 냉장고 문을 여는 장면(정해 둔 동작, 384번 중 384번 열기·MDE 기준 243번)입니다. 다시 학습한 동작은 MDE 기준 328번입니다. 세탁기·식기세척기 문과 학습 결과는 CLOiD 페이지에 있습니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
 
     <video class="mde-video" src="../media/cloid/door-fridge.mp4" poster="../media/cloid/door-fridge.jpg" controls muted loop playsinline preload="none"></video>
 
