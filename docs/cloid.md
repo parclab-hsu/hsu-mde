@@ -40,10 +40,11 @@
 
 ### 컵별 학습 첫 결과 (2026-12-14)
 
-종이컵 16 oz와 PET 컵 9 oz의 첫 학습이 끝났습니다. 정해 둔 동작과 같은 조건(128개 환경 × 3회 = 384번)으로 비교했습니다.
+종이컵 16 oz, PET 컵 9 oz·16 oz·20 oz의 첫 학습이 끝났습니다. 정해 둔 동작과 같은 조건(128개 환경 × 3회 = 384번)으로 비교했습니다.
 
 <div class="mde-grid">
 <figure><video src="../media/cloid/cup-paper16-trained.mp4" poster="../media/cloid/cup-paper16-trained.jpg" controls muted loop playsinline preload="none"></video><figcaption>종이컵 16 oz, 학습된 동작</figcaption></figure>
+<figure><video src="../media/cloid/cup-pet20-trained.mp4" poster="../media/cloid/cup-pet20-trained.jpg" controls muted loop playsinline preload="none"></video><figcaption>PET 컵 20 oz, 학습된 동작</figcaption></figure>
 </div>
 
 | 컵 | 동작 | 들기 성공 | MDE 기준 성공 |
@@ -52,8 +53,14 @@
 | 종이컵 16 oz | 학습된 동작 | 381 / 384 | 73 / 384 |
 | PET 컵 9 oz | 정해 둔 동작 | 209 / 384 | 0 / 384 |
 | PET 컵 9 oz | 학습된 동작 | 95 / 384 | 1 / 384 |
+| PET 컵 16 oz | 정해 둔 동작 | 352 / 384 | 14 / 384 |
+| PET 컵 16 oz | 학습된 동작 | 327 / 384 | 8 / 384 |
+| PET 컵 20 oz | 정해 둔 동작 | 384 / 384 | 102 / 384 |
+| PET 컵 20 oz | 학습된 동작 | 384 / 384 | **143 / 384** |
 
 - 종이컵 16 oz는 학습된 동작도 거의 모두 들어 올립니다. 하지만 쥐는 동안 벽을 한계 안으로 누르는 쥐기는 아직 찾지 못해, MDE 기준 성공은 정해 둔 동작보다 낫지 않습니다.
+- PET 컵 20 oz는 학습된 동작이 처음으로 정해 둔 동작보다 MDE 기준 성공이 많습니다(143 대 102). 384번 모두 들어 올렸습니다.
+- PET 컵 16 oz는 학습해도 MDE 기준 성공이 거의 없습니다. 두 동작 모두 벽을 한계 넘게 누릅니다.
 - PET 컵 9 oz의 첫 학습은 도중에 무너져 정해 둔 동작보다 나쁩니다. 실패한 학습으로 보고, 같은 학습을 두 번 더 돌려 확인합니다.
 - 학습 한 번의 결과로 판단하지 않습니다. 다섯 컵 모두 세 번씩 학습한 뒤 이 표를 다시 정리합니다.
 
