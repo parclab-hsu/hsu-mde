@@ -1,5 +1,10 @@
 # 강화학습 데모 — 글씨 쓰기 1단계: 펜 쥐고 종이에 대기 (진행 중)
 
+!!! note "CLOiD 팔과 손으로 다시 (2026-12-14)"
+    CLOiD 오른손이 펜을 세 손가락으로 쥐고 종이에 대는 장면(학습된 동작, 384번 중 384번 MDE 기준 성공)입니다. 아래 내용은 팔 없이 떠 있는 Allegro Hand로 얻은 **이전 결과**입니다. 자세한 CLOiD 결과는 [CLOiD 로봇 팔과 손](cloid.md)에 있습니다.
+
+    <video class="mde-video" src="../media/cloid/pen-grasp-trained.mp4" poster="../media/cloid/pen-grasp-trained.jpg" controls muted loop playsinline preload="none"></video>
+
 글씨를 쓰려면 먼저 펜을 제대로 쥐어야 합니다. 손바닥이 아래를 향한 Allegro Hand가 Isaac Lab에서 다음을 하도록 강화학습(PPO)으로 가르쳤습니다.
 
 - 펜을 **세 손가락(엄지·검지·중지)으로 쥡니다**.
