@@ -4,19 +4,20 @@
 <span class="mde-st part">대기</span> 실행에 필요한 것이 아직 없음 · <span class="mde-st plan">계획</span> 과제가 아직 없음
 
 공개 벤치마크 [Genie Sim](https://github.com/AgibotTech/genie_sim)(AgiBot)의 변형 물체 작업을 기준으로, MDE 결과를
-**같은 조건에서** 비교하기 위한 틀입니다. 지금 있는 것은 비교 규칙, MDE 쪽 기준선, 로봇 손으로 실행한 후보 하나, 그리고 티셔츠 접기를 양쪽에서 한 번씩 실행한 결과입니다.
+**같은 조건에서** 비교하기 위한 틀입니다. 지금 있는 것은 비교 규칙, MDE 쪽 기준선, 로봇 손으로 실행한 후보 둘, 그리고 티셔츠 접기를 양쪽에서 한 번씩 실행한 결과입니다.
 **같은 조건으로 비교할 수 있는 Genie Sim 결과는 아직 없습니다.** 티셔츠 접기는 두 쪽이 천을 쥐는 방식이 달라 「비교 불가」로 나란히 실었습니다.
 그래서 이 페이지에는 두 시스템의 우열을 말하는 수치가 없습니다.
 
 | 과제 | 비교 대상 (Genie Sim) | MDE 기준선 | MDE 후보 | 같은 조건 비교 |
 |---|---|---|---|---|
-| 1. 정사각 천 접기 | 대기 (장면이 없음) | 측정 3회 | Allegro Hand 측정 3회 · CLOiD 계획 | 아직 없음 |
+| 1. 정사각 천 접기 | 대기 (장면이 없음) | 측정 3회 | Allegro Hand 두 가지 경로, 각 측정 3회 · CLOiD 계획 | 아직 없음 |
 | 2. 티셔츠 접기 | 측정 1회 | 측정 1회 | CLOiD 팔과 손 계획 | 없음 (쥐는 방식이 다름) |
 
 !!! info "한눈에"
     - 첫 과제는 **천 접기**입니다. MDE 기준선은 접힘 오차 117.85 mm에서 시작해 놓고 1초 뒤 **10.20 mm**입니다.
     - 집기를 끈 대조군은 117.85 mm 그대로입니다. 접힘이 집기에서 나온다는 확인입니다.
-    - 후보 하나를 실행했습니다. Isaac Lab + Allegro Hand는 놓고 1초 뒤 **11.58 mm**(3회의 중앙값)입니다. 집는 방식과 경로가 기준선과 달라 차이는 내지 않고 나란히 실었습니다.
+    - 후보 둘을 실행했습니다. Isaac Lab + Allegro Hand는 과제의 손 경로에서 놓고 1초 뒤 **11.58 mm**, 기준선과 같은 운반 경로에서 **9.19 mm**(각 3회의 중앙값)입니다. 집는 방식이 기준선과 달라 차이는 내지 않고 나란히 실었습니다.
+    - 세 실행을 나란히 그린 영상과 Allegro Hand가 접는 장면 영상을 과제 1의 「영상」에 실었습니다.
     - 정사각 천의 Genie Sim 쪽과 CLOiD 팔과 손은 아직 실행하지 않았습니다. 아래 표에 무엇이 필요한지 적었습니다.
     - Genie Sim에 준비된 접기 과제는 티셔츠입니다. 과제 2에서 양쪽을 한 번씩 실행했습니다. Genie Sim 쪽은 세 단계 모두 실패, MDE 쪽은 세 단계 모두 통과입니다.
     - 이 차이는 **천을 쥐는 방식의 차이**입니다. 어느 쪽이 더 잘 접는지를 말하는 결과가 아닙니다.
@@ -41,6 +42,7 @@
 | 집기 없음 | 대조군 | <span class="mde-st done">측정</span> | 기준선과 같은 경로를 지나가되 아무것도 집지 않음 | — |
 | MDE 천 모델 (CPU) | **기준선** | <span class="mde-st done">측정</span> | 로봇과 시뮬레이터 없이 MDE 천 모델만으로, 정해 둔 경로로 모서리를 집어 접음 | — |
 | MDE + Isaac Lab + Allegro Hand | 후보 | <span class="mde-st done">측정</span> | 이 사이트의 [수건 접기](towel.md) 과제를 절차의 세 시작 방향에서 정해 둔 동작으로 실행하고, 천의 점 기록을 같은 채점기로 채점 | — |
+| MDE + Isaac Lab + Allegro Hand, 기준선의 운반 경로 | 후보 | <span class="mde-st done">측정</span> | 같은 과제와 손으로, 옮기는 구간만 기준선의 경로(직선·일정한 속도·최고 높이 0.10 m·2초·반대쪽 대칭점까지)로 바꿔 실행 | — |
 | MDE + CLOiD 팔과 손 | 후보 | <span class="mde-st plan">계획</span> | 같은 접기를 [CLOiD 팔과 손](cloid.md)으로 | CLOiD 손의 천 접기 과제 |
 
 - **대조군**은 아무것도 하지 않았을 때의 값입니다. 기준선이 이 값과 같다면 과제가 아무것도 재지 못하는 것입니다.
@@ -74,6 +76,7 @@
 | 집기 없음 (대조군) | 3 | 117.85 mm | 117.85 mm | 117.85 mm | 0.00 | 0.00 % |
 | **MDE 천 모델 (CPU, 기준선)** | 3 | 117.85 mm | 7.61 mm | **10.20 mm** | 0.91 | 5.25 % |
 | MDE + Isaac Lab + Allegro Hand (후보) | 3 | 117.85 mm | 10.21 mm | 11.58 mm | 0.90 | 9.83 % |
+| MDE + Isaac Lab + Allegro Hand, 기준선의 운반 경로 (후보) | 3 | 117.85 mm | 10.23 mm | 9.19 mm | 0.92 | 9.90 % |
 | MDE + CLOiD 팔과 손 | – | – | – | – | – | – |
 
 !!! warning "이 표를 읽을 때"
@@ -82,8 +85,22 @@
     - **천의 소재 값은 측정값이 아닙니다.** 눈으로 맞춘 잠정값이며, 다른 계산 방식의 소재 값과 맞바꿔 쓸 수 없습니다.
     - **Allegro Hand 후보는 기준선과 조건이 다릅니다.** 천의 소재와 채점기는 같지만, 손가락 끝 사이에 천을 끼워 집고 수건 접기 과제의 손 경로를 따라갑니다. 그래서 기준선과의 차이를 내지 않았고, 「손이 있으면 덜 접힌다」로 읽을 수 없습니다.
     - **Allegro Hand 후보의 세 값은 서로 다릅니다**(놓고 1초 뒤 13.78 · 3.35 · 11.58 mm, 표는 중앙값). 시작 상태가 실행마다 조금씩 다르기 때문입니다. 방향마다 한 번씩이라 방향의 효과로 읽지 않습니다. 학습한 정책이 아니라 정해 둔 동작입니다.
+    - **운반 경로를 맞춘 후보도 기준선과 같은 조건은 아닙니다.** 맞춘 것은 옮기는 구간뿐입니다. 손가락 끝 사이에 천을 끼워 집는 방식(모서리보다 조금 안쪽), 옮기기 앞뒤의 접근과 내려놓기, 손을 여는 시점은 그대로 다릅니다. 세 값은 8.36 · 9.19 · 10.57 mm이고 과제 자체 판정은 3회 모두 성공입니다.
+    - **두 Allegro Hand 후보의 차이(11.58 mm와 9.19 mm)로 경로의 우열을 말할 수 없습니다.** 같은 설정을 두 번 실행했을 때 한 시행의 값이 10.54 mm와 8.36 mm로 달랐습니다. 후보마다 3회뿐입니다.
+    - **접힘 오차는 평면 위 거리만 봅니다.** 기준선은 놓고 1초 뒤에도 천의 일부가 바닥에서 최대 42 mm 떠 있고, 옮기는 동안 천 전체가 끌려가 움직이지 않아야 할 반대쪽 모서리가 34 mm 밀렸습니다(시작 방향 0°). 접힘 오차에는 이 둘이 드러나지 않습니다. 아래 영상에서 볼 수 있습니다.
     - 최대 늘어남은 표식 점 간격으로 잰 값입니다. 실제 천의 찢김 시험 결과가 아닙니다.
     - 모든 값은 시뮬레이션입니다.
+
+### 영상
+
+<figure><video class="mde-video" src="../media/demo/bench-fold-three-runs.mp4" poster="../media/demo/bench-fold-three-runs.jpg" controls muted loop playsinline preload="none"></video><figcaption>세 실행을 나란히: 기준선(왼쪽), Allegro Hand 과제 경로(가운데), Allegro Hand 기준선의 운반 경로(오른쪽). 시작 방향 0°인 시행, 절반 속도. 기록된 천의 점을 그대로 그린 것이고 손은 그리지 않았습니다. 아래 곡선은 매 순간의 접힘 오차, 점선은 각 실행이 천을 놓은 시점입니다</figcaption></figure>
+
+<figure><video class="mde-video" src="../media/demo/bench-fold-allegro.mp4" poster="../media/demo/bench-fold-allegro.jpg" controls muted loop playsinline preload="none"></video><figcaption>Isaac Lab에서 Allegro Hand가 기준선의 운반 경로로 접는 장면, 절반 속도. 위 표를 만든 실행과 같은 설정으로 따로 녹화한 것이어서 값이 조금 다릅니다. 화면 위 접힘 오차는 과제가 내는 값이고, 표의 채점기 값과 정의가 다릅니다</figcaption></figure>
+
+- 세 그림은 시간축을 옮기기 시작한 순간에 맞췄습니다. Allegro Hand 쪽은 그 전에 손이 내려와 모서리를 집는 구간이 있습니다.
+- 기준선의 그물이 성긴 것은 천을 9 × 9 점으로 계산했기 때문입니다. Allegro Hand 쪽은 21 × 21 점입니다.
+- 오차가 먼저 줄어드는 쪽이 더 잘 접는 것은 아닙니다. 과제 경로는 옮기는 시간이 더 짧게 정해져 있습니다.
+- 영상의 구도와 글자, 정지 구간은 Gemini(Antigravity)로 두 차례 점검해 다듬었습니다. 값은 기록 그대로입니다.
 
 연구실 홈페이지의 [Genie Sim · MDE 천 접기 비교](https://parclab-hsu.github.io/projects/genie-sim-mde-fold/)에 실린
 놓고 1초 뒤 10.20 mm와 대조군 117.85 mm는 이 도구로 다시 실행해 같은 값을 얻었습니다. 놓기 직전 값은 그 페이지 7.05 mm, 여기 7.61 mm로 다릅니다.
@@ -124,8 +141,16 @@ Genie Sim에 준비된 접기 과제는 정사각 천이 아니라 **티셔츠**
     - **늘어남의 원인은 확인했습니다.** 손 모델이 아니라, 촘촘한 티셔츠 메시에서 천 계산이 한 번의 계산 주기 안에 충분히 수렴하지 않는 것입니다.
       손 없이 집는 점만 옮기는 시험에서 계산을 더 잘게 나누고 두 손을 따로 묶으면, 첫 접기의 최대 늘어남이 원래 길이의 약 2.4배에서 약 1.3배로 줄었습니다(각 1회).
       아직 충분히 작은 값은 아니고, 위 표의 실행에는 반영하지 않았습니다.
-    - 모든 값은 시뮬레이션입니다. 영상과 실행 조건은 연구실 홈페이지의
+    - 모든 값은 시뮬레이션입니다. 실행 조건의 자세한 내용은 연구실 홈페이지의
       [Genie Sim · MDE 천 접기 비교](https://parclab-hsu.github.io/projects/genie-sim-mde-fold/)에 있습니다.
+
+### 영상
+
+<figure><video class="mde-video" src="https://parclab-hsu.github.io/assets/genie-sim-mde/genie_mde_fold_head.mp4" poster="https://parclab-hsu.github.io/assets/genie-sim-mde/genie_mde_fold_head.jpg" controls muted loop playsinline preload="none"></video><figcaption>머리 카메라 시점, 두 쪽 모두 같은 시간표. 왼쪽 Genie Sim + G2 양팔, 오른쪽 MDE 천 모델 + CLOiD 손</figcaption></figure>
+
+<figure><video class="mde-video" src="https://parclab-hsu.github.io/assets/genie-sim-mde/mde_cloid_fold_side.mp4" poster="https://parclab-hsu.github.io/assets/genie-sim-mde/mde_cloid_fold_side.jpg" controls muted loop playsinline preload="none"></video><figcaption>MDE 천 모델 + CLOiD 손(기준선), 옆 시점</figcaption></figure>
+
+두 영상은 연구실 홈페이지에 실린 것을 그대로 불러옵니다. 첫 영상 왼쪽의 Genie Sim 장면·티셔츠·로봇 모델은 AgiBot Genie Sim 자산이며(자산 CC BY-NC-SA 4.0), 이를 포함한 비교 영상도 같은 조건(비상업·출처 표시·동일 조건)으로 공개된 것입니다.
 
 ## Genie Sim에서 확인한 것
 
@@ -161,7 +186,7 @@ MDE가 주로 다루는 것은 접촉력에서 나온 눌림과 남는 자국, �
 1. 과제 2(티셔츠): Genie Sim에서 천을 실제로 집어 드는 동작을 찾아 같은 경로로 양쪽을 다시 실행하고, 반복 실행으로 단계별 통과율을 냅니다. MDE 쪽은 집는 자리 근처의 늘어남을 줄입니다.
 2. 과제 1(정사각 천)은 Genie Sim에 같은 장면을 만들어 실행하고, 천의 표식 점을 뽑아 같은 채점기로 채점합니다.
 3. 천 크기·소재·손 경로가 다르면 한쪽으로 맞춰 다시 실행합니다. 맞추지 못한 조건은 「비교 불가」로 표시한 채 나란히 싣습니다.
-4. Allegro Hand 후보를 기준선과 같은 경로로도 실행해 다른 조건을 집는 방식 하나로 줄이고, CLOiD 팔과 손을 후보로 추가합니다.
+4. Allegro Hand 후보는 옮기는 구간을 기준선과 맞췄습니다. 남은 차이(집는 방식, 접근과 내려놓기)를 줄이고 반복 실행으로 산포를 내며, CLOiD 팔과 손을 후보로 추가합니다.
 
 ## 관련 페이지
 
