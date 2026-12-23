@@ -100,6 +100,8 @@
 
 <figure><video class="mde-video" src="../media/demo/bench-fold-allegro.mp4" poster="../media/demo/bench-fold-allegro.jpg" controls muted loop playsinline preload="none"></video><figcaption>Isaac Lab에서 Allegro Hand가 기준선의 운반 경로로 접는 장면, 절반 속도. 천 모델을 고치기 전에 표와 같은 설정으로 따로 녹화한 것이어서 값이 조금 다릅니다. 화면 위 접힘 오차는 과제가 내는 값이고, 표의 채점기 값과 정의가 다릅니다</figcaption></figure>
 
+<figure><video class="mde-video" src="../media/demo/bench-fold-cloid.mp4" poster="../media/demo/bench-fold-cloid.jpg" controls muted loop playsinline preload="none"></video><figcaption>Isaac Lab에서 CLOiD 팔과 손이 기준선의 운반 경로로 접는 장면, 절반 속도(2026-12-24). 오른손 엄지와 검지 끝으로 모서리를 집습니다. 표를 만든 실행과 같은 설정으로 따로 녹화한 한 시행이어서 값이 조금 다릅니다. 화면 위 접힘 오차는 과제가 내는 값이고, 표의 채점기 값과 정의가 다릅니다. 놓은 뒤 손이 조금만 올라가 접힌 모서리 한쪽을 가립니다</figcaption></figure>
+
 - 세 그림은 시간축을 옮기기 시작한 순간에 맞췄습니다. Allegro Hand 쪽은 그 전에 손이 내려와 모서리를 집는 구간이 있습니다.
 - 기준선의 그물이 성긴 것은 천을 9 × 9 점으로 계산했기 때문입니다. Allegro Hand 쪽은 21 × 21 점입니다.
 - 오차가 먼저 줄어드는 쪽이 더 잘 접는 것은 아닙니다. 과제 경로는 옮기는 시간이 더 짧게 정해져 있습니다.
